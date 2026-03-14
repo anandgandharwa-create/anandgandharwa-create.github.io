@@ -1,0 +1,12 @@
+[
+ {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.niotron.anandgandharwa.MindOS",
+   "sha256_cert_fingerprints": [
+    "2B:FB:0A:85:F7:44:7A:72:B4:78:FB:AF:06:06:9D:C4:C4:88:BA:DC:81:5B:8A:89:19:3B:53:1B:94:E0:E2:A7"
+   ]
+  }
+ }
+]
